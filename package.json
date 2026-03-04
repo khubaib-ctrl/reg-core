@@ -1,6 +1,6 @@
 {
   "name": "rag-core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Minimal, elegant RAG framework for TypeScript — zero dependencies, production-grade.",
   "type": "module",
   "main": "./dist/index.cjs",
